@@ -10,6 +10,24 @@
             margin: 0;
             padding: 0;
         }
+        @media (max-width: 600px)
+        {
+            p
+            {
+                display: flex;
+                justify-content: center;
+                font-size: 0.5rem
+            }
+            a
+            {
+                color: red;
+                font-size: 0.5rem
+            }
+            footer
+            {
+                flex-direction: column;
+            }
+        }
         body
         {
             display: flex;
@@ -38,17 +56,19 @@
         }
         footer
         {  
+            display: flex;
+            justify-content: center;
             margin: auto 0 0 0;
-            display: block;
             padding: 1rem;
         }
 
         /* classes name */
         .main_title
         {
-            font-size: 3rem;
             display: flex;
             justify-content: center;
+            font-size: 3rem;
+            text-align: center;
         }
         </style>
     </head>
@@ -67,12 +87,11 @@
     <footer>
         <table>
             <tr>
-                <td><p>contact: </p></td>
-                <td><a href="mailto:reixee@burhan.quest">reixee@burhan.quest</a></td>
-                <td><p>, last updated: 17 december 2026</p></td>
+            <th><p>contact: </p></th>
+            <th><a href="mailto:reixee@burhan.quest">reixee@burhan.quest</a></th>
             </tr>
         </table>
-        
+        <p>| last updated: 17 december 2026</p>
     </footer>
 </html>
 
